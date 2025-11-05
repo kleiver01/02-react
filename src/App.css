@@ -1,0 +1,131 @@
+body {
+  background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  color: #18181b;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  width: 100%;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 450px 1fr;
+  gap: 64px;
+}
+
+aside {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px 0 rgba(60, 72, 100, 0.08);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #18181b;
+}
+
+h1 {
+  font-size: 2.2em;
+  line-height: 1.1;
+  margin: 0 0 0.5em 0;
+  color: #3730a3;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 1.15em;
+  line-height: 1.1;
+  margin: 0 0 1.5em 0;
+  opacity: .85;
+  color: #6366f1;
+}
+
+form {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+label {
+  font-size: .95em;
+  color: #334155;
+  margin-bottom: 0.5em;
+}
+
+input[type="text"] {
+  padding: 0.6em 1em;
+  border: 1.5px solid #c7d2fe;
+  border-radius: 8px;
+  font-size: 1em;
+  background: #f1f5f9;
+  transition: border 0.2s;
+  margin-top: 0.3em;
+}
+input[type="text"]:focus {
+  border-color: #6366f1;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #6366f1 0%, #818cf8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 1.5em;
+  font-size: 1em;
+  font-weight: 600;
+  margin-top: 0.7em;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(99, 102, 241, 0.08);
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #4f46e5 0%, #6366f1 100%);
+  transform: translateY(-2px) scale(1.03);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li:hover {
+  background: #e0e7ff;
+  box-shadow: 0 2px 12px 0 rgba(99, 102, 241, 0.10);
+}
+
+li button {
+  background: #f87171;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4em 1em;
+  font-size: 0.95em;
+  font-weight: 500;
+  margin-left: 1em;
+  box-shadow: 0 1px 4px 0 rgba(248, 113, 113, 0.10);
+  transition: background 0.2s, transform 0.1s;
+}
+li button:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  aside, section {
+    padding: 1.5rem 1rem;
+  }
+}
